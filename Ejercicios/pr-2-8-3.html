@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pr-2-8-3 yolanda</title>
+    <style>
+        *{
+        box-sizing: border-box;
+        font-family: sans-serif;
+        font-size: 1.3rem;
+        color: white;
+    }
+    .container{
+        width: 600px;
+        height: 500px;
+        background-color: #dbc8c8;
+        display: flex;
+        align-items: end;
+        gap: 10px;
+        & div{
+            width: 150px;
+            height: 95%;
+            background: purple;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            &:nth-child(2){
+                height: 80%;
+            }
+            &:nth-child(3){
+                height: 60%;
+            }
+        }
+       }
+        /* ***********dado************* */
+        .wrapper{
+            width: 600px;
+            height: 500px;
+            background-color: lime;
+            display: flex;
+            flex-flow: wrap;
+            justify-content: space-evenly;
+            align-content: space-evenly;
+        }
+        .dado{
+            width: 160px;
+            height: 169px;
+            background-color: red;
+            border-radius: 6px;
+            display: flex;
+            display: flex;
+            & span{
+                width: 32px;
+                height: 32px;
+                padding: 5px;
+                background-color: black;
+                border-radius: 50%;
+            }            
+        }
+        .dado1{
+                align-items: center;   /* centra en fila */
+                justify-content: center;    /* centra el columna(eje secundario) */
+            }
+            .dado2{
+                justify-content: space-between;  
+                & span:nth-child(2) {
+                    align-self: flex-end;
+                }    
+            }
+            .dado2{
+                 & span:nth-child(2) {
+                    align-self: flex-end;
+                }
+            }
+    
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+    </div>
+
+    <div class="wrapper">
+        <div class="dado dado1">
+         <span></span>
+        </div>
+        <div class="dado dado2"><span></span><span></span></div>
+        <div class="dado dado3"><span></span><span></span><span></span></div>
+        <div class="dado dado4"><span></span><span></span><span></span><span></span></div>
+        <div class="dado dado5"><sapan></sapan>
+        <sapan></sapan>
+        <sapan></sapan>
+        <sapan></sapan>
+        <sapan></sapan></div>
+        <div class="dado dado6"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      
+    </div>
+</body>
+</html>
