@@ -8,8 +8,7 @@
         *{
         box-sizing: border-box;
         font-family: sans-serif;
-        font-size: 1.3rem;
-        color: white;
+       
     }
     .container{
         width: 600px;
@@ -18,7 +17,10 @@
         display: flex;
         align-items: end;
         gap: 10px;
+        margin-bottom: 20px;
         & div{
+             font-size: 1.3rem;
+            color: white;
             width: 150px;
             height: 95%;
             background: purple;
@@ -42,38 +44,119 @@
             flex-flow: wrap;
             justify-content: space-evenly;
             align-content: space-evenly;
+            margin-bottom: 20px;
+
         }
-        .dado{
+        .dado {
             width: 160px;
-            height: 169px;
+            height: 160px;
             background-color: red;
-            border-radius: 6px;
+            border-radius: 10px;
             display: flex;
-            display: flex;
-            & span{
-                width: 32px;
-                height: 32px;
-                padding: 5px;
+            padding: 5px;
+            flex-flow: wrap;
+
+            & span {
+                width: 30px;
+                height: 30px;
                 background-color: black;
                 border-radius: 50%;
-            }            
+            }
         }
-        .dado1{
-                align-items: center;   /* centra en fila */
-                justify-content: center;    /* centra el columna(eje secundario) */
+
+        .dado1 {
+            align-items: center;
+            justify-content: center;
+        }
+
+        .dado2 {
+            justify-content: space-between;
+
+            & span:nth-child(2) {
+                align-self: flex-end;
             }
-            .dado2{
-                justify-content: space-between;  
-                & span:nth-child(2) {
-                    align-self: flex-end;
-                }    
+        }
+
+        .dado3 {
+            justify-content: space-between;
+
+            & span:nth-child(2) {
+                align-self: center;
             }
-            .dado2{
-                 & span:nth-child(2) {
-                    align-self: flex-end;
+
+            & span:nth-child(3) {
+                align-self: flex-end;
+            }
+        }
+
+        .dado4 {
+            justify-content: space-between;
+            align-content: space-between;
+
+            & span:nth-child(odd) {
+                margin-right: 60px;
+            }
+        }
+
+        .dado5 {
+            justify-content: space-between;
+            align-content: space-between;
+
+            & span:nth-child(1),
+            & span:nth-child(4) {
+                margin-right: 60px;
+            }
+
+            & span:nth-child(3) {
+                margin: 0 60px;
+            }
+        }
+
+        .dado6 {
+            justify-content: space-between;
+            align-content: space-between;
+
+            & span:nth-child(odd) {
+                margin-right: 60px;
+            }
+        }
+        /* ***********MENÚ-SECTION-NAV************* */
+        section{
+            width: 80%;
+            height: 200px;
+            
+        }
+        nav{
+           width: 100%;
+           height: 200px;
+           display: flex;
+           & a{
+            flex: 150px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            font-size: 1.3rem;
+            color: white;
+            transition: all .5s ease;
+            &:nth-child(1){background-color: #266400;}
+            &:nth-child(2){background-color: #f1a500;}
+            &:nth-child(3){background-color: #5882b5;}
+            &:nth-child(4){background-color: #770282;}
+            & span{ 
+                display: block;
+                transform: rotate(-90deg);
+                transition: all .5s ease;
+            }
+            &:hover{
+                flex-grow: 10;
+                & span{
+                    transform: rotate(0deg);
                 }
             }
-    
+
+           } 
+        }
     </style>
 </head>
 <body>
@@ -90,13 +173,18 @@
         <div class="dado dado2"><span></span><span></span></div>
         <div class="dado dado3"><span></span><span></span><span></span></div>
         <div class="dado dado4"><span></span><span></span><span></span><span></span></div>
-        <div class="dado dado5"><sapan></sapan>
-        <sapan></sapan>
-        <sapan></sapan>
-        <sapan></sapan>
-        <sapan></sapan></div>
+        <div class="dado dado5"><span></span><span></span><span></span><span></span><span></span></div>
         <div class="dado dado6"><span></span><span></span><span></span><span></span><span></span><span></span></div>
       
     </div>
+    <section>
+        <nav>
+            <!-- a[href=#]*4 -->
+             <a href="#"><span>CENTRO</span></a>
+             <a href="#"><span>PROFESORES</span></a>
+             <a href="#"><span>ASIGNATURAS</span></a>
+             <a href="#"><span>CENTRO</span></a>
+        </nav>
+    </section>
 </body>
 </html>
